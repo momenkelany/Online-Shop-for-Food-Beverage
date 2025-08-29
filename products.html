@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Fresh Bites</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header and Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-utensils"></i> Fresh Bites</h2>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="products.html" class="nav-link active">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>Discover our carefully curated selection of premium food and beverages</p>
+        </div>
+    </section>
+
+    <!-- Product Categories Filter -->
+    <section class="product-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="beverages">Beverages</button>
+                <button class="filter-btn" data-filter="fresh">Fresh Products</button>
+                <button class="filter-btn" data-filter="packaged">Packaged Goods</button>
+                <button class="filter-btn" data-filter="organic">Organic</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Coffee Products -->
+                <div class="product-card" data-category="beverages">
+                    <div class="product-image">
+                        <img src="https://pixabay.com/get/g237fbc6ae31ee8480e4057bba31c494e95ca5b25ab49f5dff89e146994d94f6535f1dc18790b5b0ac0457e944b7d9b844686ba9857f637d90a445bfb7da7edf6_1280.jpg" alt="Premium Coffee">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Coffee Blend</h3>
+                        <p class="product-description">Rich, aromatic coffee blend from the finest beans</p>
+                        <p class="price">$24.99</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Fresh Fruits -->
+                <div class="product-card" data-category="fresh organic">
+                    <div class="product-image">
+                        <img src="https://pixabay.com/get/g98fd6a64a1858f6140ba0337f39c59ea50e5f88a1a12c017fed9467102d97ef20fde66ac6b596c11484007adee7e44ac541cf27d6266fc48cb400d13fce7331a_1280.jpg" alt="Fresh Fruits">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Organic Fruit Basket</h3>
+                        <p class="product-description">Fresh, organic seasonal fruits</p>
+                        <p class="price">$18.50</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Artisan Bread -->
+                <div class="product-card" data-category="fresh">
+                    <div class="product-image">
+                        <img src="https://pixabay.com/get/g99eb07a26887005965dbd63bc28cc0e9e3002ce991498fa67778f6f0f20e1447ba52c32f3c34d05067c36ca5dbd78758af3a490b96a542730096aaeeec978b21_1280.jpg" alt="Artisan Bread">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Artisan Sourdough</h3>
+                        <p class="product-description">Handcrafted sourdough bread, baked fresh daily</p>
+                        <p class="price">$8.99</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Gourmet Cheese -->
+                <div class="product-card" data-category="fresh">
+                    <div class="product-image">
+                        <img src="https://pixabay.com/get/g1824f1e1d660aaa1b98f38ee19b9410c54e812506d9d327ec3110fcb1d5a365f5ba05bdab3c8d2881e609545287f9c98e84b606024c142d92142193e41c4e291_1280.jpg" alt="Aged Cheese">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Aged Cheese Selection</h3>
+                        <p class="product-description">Premium aged cheeses from European artisans</p>
+                        <p class="price">$32.75</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Specialty Beverages -->
+                <div class="product-card" data-category="beverages">
+                    <div class="product-image">
+                        <img src="https://pixabay.com/get/g8cb428ebd9562386b9f95edceca7e1ec87fedfba41857b6d12a95ab43739683a686b72522fe09379f0b1a614220161021bd9bdf10c926675e4104d114bc8436c_1280.jpg" alt="Specialty Tea">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Herbal Tea Collection</h3>
+                        <p class="product-description">Curated selection of premium herbal teas</p>
+                        <p class="price">$16.99</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Gourmet Snacks -->
+                <div class="product-card" data-category="packaged">
+                    <div class="product-image">
+                        <img src="https://pixabay.com/get/g8c4c7fc38c54f322e9c276027759a95a33b4a0d45b44a5acc7d19a6206ad59e5eeb627793dfa548c0e19cc0810794710504e07dfa99a07daed1104c0b656ab47_1280.jpg" alt="Gourmet Snacks">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Artisan Crackers</h3>
+                        <p class="product-description">Handcrafted crackers with seeds and herbs</p>
+                        <p class="price">$12.50</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Specialty Items -->
+                <div class="product-card" data-category="packaged">
+                    <div class="product-image">
+                        <img src="https://pixabay.com/get/gbdc0af91d3468eb1d05e5b26566d6a0d535c940e76c4213f7dd62863e0688e7e5beef7eb158b9af07c6f8ccdd882a11c458b1cd4cf232b01917249406d6c51fc_1280.jpg" alt="Gourmet Preserves">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Artisan Preserves</h3>
+                        <p class="product-description">Small-batch jams and preserves</p>
+                        <p class="price">$14.25</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Fresh Vegetables -->
+                <div class="product-card" data-category="fresh organic">
+                    <div class="product-image">
+                        <img src="https://pixabay.com/get/g469b29041f5dd0d7422937cc9089904966ef150910e59d63e8eba82c750fbfa91e964d9a45788bd636e32556539bea916d2d63c0da57ee07ec58302ea6a85c81_1280.jpg" alt="Fresh Vegetables">
+                        <div class="product-overlay">
+                            <button class="quick-view-btn">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Organic Vegetable Box</h3>
+                        <p class="product-description">Farm-fresh organic vegetables</p>
+                        <p class="price">$22.00</p>
+                        <button class="btn btn-secondary">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-utensils"></i> Fresh Bites</h3>
+                    <p>Premium food and beverages for the discerning palate. Quality you can taste, freshness you can trust.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                      <p><i class="fas fa-map-marker-alt"></i> 6th of October City, Giza, Egypt </p>
+                        <p><i class="fas fa-phone"></i> +20 123456789</p>
+                        <p><i class="fas fa-envelope"></i> info@freshbites.com</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Business Hours</h4>
+                    <div class="hours">
+                        <p>Monday - Friday: 8:00 AM - 8:00 PM</p>
+                        <p>Saturday: 9:00 AM - 6:00 PM</p>
+                        <p>Sunday: 10:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Fresh Bites. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
